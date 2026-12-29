@@ -1,5 +1,7 @@
 # SightTrack — Real-Time Sports & Traffic Vision Tracker
 
+![SightTrack Live Demo](assets/demo.gif)
+
 A **Python + OpenCV + FastAPI + WebSocket** real-time computer vision platform performing **ByteTrack-style two-stage multi-object tracking**, **virtual tripwire per-lane counting**, **calibrated speed zones**, and **live Gaussian Turbo heatmaps** — with an optional **YOLOv8 (`ultralytics`)** detector plug-in for uploaded `.mp4` video analysis.
 
 ## Pipeline Modes (Transparent by Design)
