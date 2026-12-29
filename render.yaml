@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sighttrack
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: SIGHTTRACK_DETECTOR
+        value: opencv
+      - key: SIGHTTRACK_FPS
+        value: "20"
